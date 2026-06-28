@@ -155,6 +155,6 @@ sudo systemctl start discordbot
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
-Proyek ini didistribusikan di bawah lisensi **MIT License**. Lihat berkas `LICENSE` untuk informasi lebih lanjut.
+[MIT License](./LICENSE) — Copyright © 2026 Kupzed
