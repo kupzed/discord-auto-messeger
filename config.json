@@ -1,17 +1,8 @@
 {
-  "Config": [
-    {
-      "token": "Bot YOUR_DISCORD_BOT_TOKEN",
-      "channelid": "YOUR_CHANNEL_ID",
-      "interval_seconds": 300,
-      "messages": [
-        "PENJILAT KONTOL",
-        "MANA OCIIM ? KICEP AJA DARITADI",
-        "TUKANG JILAT SANA-SINI NGENTOT",
-        "GAK SUKA AMA GW KETEMU AJA KONTOL",
-        "KANG JILATIN DAO"
-      ]
-    }
+  "interval_seconds": 300,
+  "messages": [
+    "Halo dari Bot! [Pesan #{counter}] - Waktu: {now}",
+    "Bot ini berjalan 24/7 secara otomatis. [Pesan #{counter}]",
+    "Update status terkini pada {now} (Total terkirim: {counter})"
   ]
 }
-

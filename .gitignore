@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Logs & Runtime
+*.log
+bot.log
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS Files
+.DS_Store
+.vscode/
+.idea/
